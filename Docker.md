@@ -9,7 +9,7 @@
    2. dmgを取得してインストール
    3. 完了すると起動する
    4. "docker version"をコマンドで実行
-##この辺怪しいかも
+## この辺怪しいかも
 2. Docker上にrails環境構築
    1. rubyをdockerに導入
       - docker pull ruby:2.5.1
