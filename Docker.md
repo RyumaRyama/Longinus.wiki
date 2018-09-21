@@ -9,4 +9,6 @@
    2. dmgを取得してインストール
    3. 完了すると起動する
    4. "docker version"をコマンドで実行
-2. イメージの取得
+
+# 参考
+[docker rails MySQL](https://qiita.com/orangeboy/items/668dea05722706a11874)
