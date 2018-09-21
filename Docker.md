@@ -9,11 +9,6 @@
    2. dmgを取得してインストール
    3. 完了すると起動する
    4. "docker version"をコマンドで実行
-## この辺怪しいかも
-2. Docker上にrails環境構築
-   1. rubyをdockerに導入
-      - docker pull ruby:2.5.1
-   2. mysqlをdockerに導入
-      - docker pull mysql:5.7
+
 # 参考
-[docker rails MySQL](https://qiita.com/orangeboy/items/668dea05722706a11874)
+[docker rails MySQL](https://logicoffee.hatenablog.com/entry/2018/06/21/123928)
