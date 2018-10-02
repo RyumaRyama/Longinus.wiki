@@ -44,6 +44,11 @@ docker container status
 docker stop $(docker ps -q)
 ```
 
+## rails newするとき
+```
+docker-compose run web rails new . --force
+```
+
 # 参考
 - [docker rails MySQL](https://logicoffee.hatenablog.com/entry/2018/06/21/123928)
 - [Docker: 全コンテナの一括停止・削除とイメージ削除 – rm, rmi](https://yukun.info/docker-delete-all-containers-images/)
